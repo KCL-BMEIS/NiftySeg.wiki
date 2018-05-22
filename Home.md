@@ -5,4 +5,4 @@ To download the latest version, please check out the code by copying the followi
 `git clone git@github.com:KCL-BMEIS/NiftySeg.git niftyseg`
 
 A packaged stable release is also available in the files menu above. This release in only updated once in a while, thus, it does not have the latest developments.
-For installation Instructions click [here](test)
+For installation Instructions click [here](https://github.com/KCL-BMEIS/NiftySeg/wiki/Install)
